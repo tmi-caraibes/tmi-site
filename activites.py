@@ -273,7 +273,11 @@ for _act in ACTIVITES:
 # ---------------------------------------------------------------- Fiches chantier
 # Vidéos (chantiers d'enrobé uniquement) : renseigner l'identifiant YouTube, ex. 'chantier-enrobe-friars-bay-saint-martin.html': 'dQw4w9WgXcQ'
 # Le bloc vidéo n'apparaît sur la fiche que lorsqu'un identifiant est renseigné.
-VIDEOS = {}
+VIDEOS = {
+    'chantier-enrobe-rue-de-hollande-marigot.html': 'Pp-tWpIr1Jc',
+    'chantier-enrobe-friars-bay-saint-martin.html': 'w2JsEt_9FMQ',
+    'chantier-enrobe-rue-colombier-saint-martin.html': '4Ls_bGeOuaI',
+}
 
 def video_block(vid, tfr, ten):
     thumb = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
