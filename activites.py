@@ -280,11 +280,11 @@ VIDEOS = {
 }
 
 def video_block(vid, tfr, ten):
-    thumb = f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
+    thumb = f'https://i.ytimg.com/vi/{vid}/maxresdefault.jpg'
     return f'''<div class="wrap ch-video">
   {T("Le chantier en vidéo", "The project on video", 'h2', style='margin-bottom:1.5rem')}
   <button type="button" class="yt" data-yt="{vid}" aria-label="Lire la vidéo : {a(tfr)}" data-en-label="Play the video: {a(ten)}">
-    <img src="{thumb}" alt="" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span>
+    <img src="{thumb}" data-fallback="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy" width="1280" height="720"><span class="yt-play" aria-hidden="true"></span>
   </button>
 </div>'''
 CH_SLUG = {

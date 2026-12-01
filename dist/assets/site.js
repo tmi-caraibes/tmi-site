@@ -55,6 +55,12 @@
 })();
 
 // ---------- Vidéos YouTube (chargées au clic) ----------
+document.querySelectorAll('.yt img[data-fallback]').forEach(function(i){
+  function fb(){ if(i.dataset.fallback && i.src!==i.dataset.fallback){ i.src=i.dataset.fallback; } }
+  i.addEventListener('error',fb);
+  i.addEventListener('load',function(){ if(i.naturalWidth<=120) fb(); }); // YouTube renvoie une image grise 120 px si la HD n'existe pas
+  if(i.complete && i.naturalWidth && i.naturalWidth<=120) fb();
+});
 document.querySelectorAll('.yt[data-yt]').forEach(function(b){
   b.addEventListener('click',function(){
     var f=document.createElement('iframe');

@@ -449,7 +449,7 @@ form .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 @media (max-width:600px){.ch-fiche div{grid-template-columns:1fr;gap:.2rem}}
 .ch-video{margin-top:clamp(40px,5vw,64px)}
 .yt,.yt-frame{display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;background:var(--marine);position:relative;cursor:pointer;overflow:hidden}
-.yt img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.yt img{width:100%;height:100%;object-fit:cover}
 .yt-play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--bleu)}
 .yt-play::after{content:"";position:absolute;inset:0;background:#fff;clip-path:polygon(38% 28%,38% 72%,72% 50%)}
 .yt:hover .yt-play{background:var(--bleu-fonce)}
