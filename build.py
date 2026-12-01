@@ -208,6 +208,7 @@ FOOT = f'''</main>
           <li>{ADDR_FR}</li>
           <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
           <li><a href="contact.html" data-en="Contact form">Formulaire de contact</a></li>
+          <li><a href="https://www.youtube.com/@tmi-caraibes" target="_blank" rel="noopener" data-en="Our projects on YouTube">Nos chantiers sur YouTube</a></li>
         </ul>
       </div>
     </div>
