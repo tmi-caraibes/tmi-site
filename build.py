@@ -1167,6 +1167,9 @@ headers = '''/*
   Cache-Control: public, max-age=3600
 '''
 open(os.path.join(DIST, '_headers'), 'w').write(headers)
+os.makedirs(os.path.join(DIST, '.well-known'), exist_ok=True)
+open(os.path.join(DIST, '.well-known', 'security.txt'), 'w').write(f'Contact: mailto:{EMAIL}\nExpires: 2027-12-31T23:59:59Z\nPreferred-Languages: fr, en\nCanonical: {BASE}.well-known/security.txt\n')
+
 
 # ---- fichiers statiques : CSS/JS/polices, images responsives ----
 os.makedirs(os.path.join(DIST, 'assets'), exist_ok=True)
